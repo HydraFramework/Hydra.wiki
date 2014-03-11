@@ -14,6 +14,7 @@
 <h3 id='why-hydra'>Why Hydra</h3>
 * Performance
 * Platform Independent
+
 <h3 id='get-started'>Get Started</h3>
 <h3 id='download'>Download</h3>
 
