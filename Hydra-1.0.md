@@ -1,4 +1,9 @@
 * Device Services
+ * Motion
+ * Background
+ * Network Status
+ * Location
+ * Audio Play/Recording
 * Push Services
 * Common Services
 * License Control
