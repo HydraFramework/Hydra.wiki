@@ -1,11 +1,18 @@
 * Device Services
  * Motion
  * Background
- * Network Status
+ * Network(Status ...)
+ * LocalNotification
  * Location
  * Audio Play/Recording
+ * PhotoAlbum/Camera/Flashlight
+ * Keyboard Customize
 * Push Services
 * Common Services
+ * Barcode
+ * Face Detection
+ * PhoneGap
+ * Crypto
 * License Control
 * Automation
  * Native Unit Test
