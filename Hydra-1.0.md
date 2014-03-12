@@ -19,6 +19,7 @@
  * Runtime Unit Test
  * App Unit Test
 * Model Builder
+ * Eclipse Plugin
 
 ## Android:
 
