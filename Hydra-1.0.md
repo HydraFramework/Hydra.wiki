@@ -5,7 +5,7 @@
  * LocalNotification
  * Location
  * Audio Play/Recording
- * PhotoAlbum/Camera/Flashlight
+ * PhotoAlbum/Camera/Flashlight/Vibrate
  * Keyboard Customize
 * Push Services
 * Common Services
