@@ -103,7 +103,7 @@ location
 <tr><td>addHeadingWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]]</td><td>add heading watcher, will be called when heading changes. callback(heading:[[LuaHeading|ClassLuaHeading]])</td></tr>
 <tr><td>start():boolean</td><td>start location service</td></tr>
 <tr><td>stop():boolean</td><td>stop location service</td></tr>
-<tr><td>newLocation(latitude:float,longitude:float):[[LuaLocation|ClassLuaLocation]]</td><td>create a new LuaLocation Object</td></tr>
+<tr><td>newLocation(latitude:float,longitude:float):[[LuaLocation|ClassLuaLocation]]</td><td>create a new [[LuaLocation|ClassLuaLocation]] Object</td></tr>
 </tbody>
 </table>
 </table>
@@ -113,7 +113,7 @@ location
 || addHeadingWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]] || add heading watcher, will be called when heading changes. callback(heading:[[LuaHeading|ClassLuaHeading]]) ||
 || start():boolean || start location service ||
 || stop():boolean || stop location service ||
-|| newLocation(latitude:float,longitude:float):[[LuaLocation|ClassLuaLocation]] || create a new LuaLocation Object ||
+|| newLocation(latitude:float,longitude:float):[[LuaLocation|ClassLuaLocation]] || create a new [[LuaLocation|ClassLuaLocation]] Object ||
 -->
 locale
 ------------------------------------------------------
