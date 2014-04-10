@@ -23,3 +23,31 @@ Event.gbind(Event.DEVICE_SHAKE, function(e)
     print(e)
 end)
 ```
+
+Services
+======================================================
+download
+------------------------------------------------------
+* add(url:string):[[ DownloadInfo | ClassDownloadInfo ]]
+* add(url:string, cachekey:string):[[ DownloadInfo | ClassDownloadInfo ]]
+* query(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]
+* delete(infoid:string):boolean
+* pause(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]
+* resume(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]
+* stop(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]
+* pauseAll
+* resumeAll
+* stopAll
+
+appmanagement
+------------------------------------------------------
+documentpreview
+------------------------------------------------------
+location
+------------------------------------------------------
+locale
+------------------------------------------------------
+email
+------------------------------------------------------
+screen
+------------------------------------------------------
