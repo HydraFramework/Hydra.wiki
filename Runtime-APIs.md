@@ -65,10 +65,10 @@ appmanagement
 <tr><td>installURL(url:string, appId:string):boolean</td><td>install app from remote url</td></tr>
 <tr><td>scan()</td><td>refresh installed apps</td></tr>
 <tr><td>remove(appId:string, withData:boolean = false):boolean</td><td>remove app, if not removeAll, app data will not be removed.</td></tr>
-<tr><td>list(category:string):[EOSList:ClassEOSList]</td><td>list apps by category</td></tr>
+<tr><td>list(category:string):[[EOSList|ClassEOSList]]</td><td>list apps by category</td></tr>
 <tr><td>pathForApp(appId:string):string</td><td>return app's absolute path by appId</td></tr>
-<tr><td>getAppSandbox(appId:string):[AppSandbox]</td><td>return the sandbox by appId</td></tr>
-<tr><td>getPageSandbox(appId:string, pageId:string = nil):[PageSandbox]</td><td>get page sandbox by appId and pageId, if pageId was not set, return the page sandbox of the default page.</td></tr>
+<tr><td>getAppSandbox(appId:string):[[AppSandbox|ClassAppSandbox]]</td><td>return the sandbox by appId</td></tr>
+<tr><td>getPageSandbox(appId:string, pageId:string = nil):[[PageSandbox|ClassPageSandbox]]</td><td>get page sandbox by appId and pageId, if pageId was not set, return the page sandbox of the default page.</td></tr>
 </tbody>
 </table>
 <!--
@@ -77,15 +77,35 @@ appmanagement
 || installURL(url:string, appId:string):boolean || install app from remote url ||
 || scan() || refresh installed apps ||
 || remove(appId:string, withData:boolean = false):boolean || remove app, if not removeAll, app data will not be removed. ||
-|| list(category:string):[EOSList:ClassEOSList] || list apps by category ||
+|| list(category:string):[[EOSList|ClassEOSList]] || list apps by category ||
 || pathForApp(appId:string):string || return app's absolute path by appId ||
-|| getAppSandbox(appId:string):[AppSandbox] || return the sandbox by appId ||
-|| getPageSandbox(appId:string, pageId:string = nil):[PageSandbox] || get page sandbox by appId and pageId, if pageId was not set, return the page sandbox of the default page.||
+|| getAppSandbox(appId:string):[[AppSandbox|ClassAppSandbox]] || return the sandbox by appId ||
+|| getPageSandbox(appId:string, pageId:string = nil):[[PageSandbox|ClassPageSandbox]] || get page sandbox by appId and pageId, if pageId was not set, return the page sandbox of the default page.||
 -->
 documentpreview
 ------------------------------------------------------
+<table class="table table-bordered table-striped table-condensed">
+<tbody>
+<tr><td><em>name</em></td><td><em>description</em></td></tr>
+<tr><td>preview(path:string):void</td><td>preview document.</td></tr>
+</tbody>
+</table>
+<!--
+|| *name* || *description* ||
+|| preview(path:string):void || preview document. ||
+-->
 location
 ------------------------------------------------------
+<table class="table table-bordered table-striped table-condensed">
+<tbody>
+<tr><td><em>name</em></td><td><em>description</em></td></tr>
+<tr><td>addLocationWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]]</td><td>add location watcher, will be called when location changes. callback(location:[[LuaFunction|ClassLuaFunction]])</td></tr>
+</tbody>
+</table>
+<!--
+|| *name* || *description* ||
+|| addLocationWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]] || add location watcher, will be called when location changes. callback(location:[[LuaFunction|ClassLuaFunction]]) ||
+-->
 locale
 ------------------------------------------------------
 email
