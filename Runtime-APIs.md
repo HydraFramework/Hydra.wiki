@@ -43,7 +43,19 @@ download
 <tr><td>stopAll()</td><td>stop all tasks</td></tr>
 </tbody>
 </table>
-
+<!--
+|| name || description ||
+|| add(url:string):[[ DownloadInfo | ClassDownloadInfo ]] || add a url to the download service, and return the download info object.||
+|| add(url:string, cachekey:string):[[ DownloadInfo | ClassDownloadInfo ]] || add a url to the download service, and return the download info object.||
+|| query(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]] || query the download info object by info id||
+|| delete(infoid:string):boolean || cancel download task by info id, and remove everything.||
+|| pause(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]] || pause task by info id and return download info ||
+|| resume(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]] || resume task by info id and return download info ||
+|| stop(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]] || stop task by info id and return download info ||
+|| pauseAll() || pause all tasks ||
+|| resumeAll() || resume all tasks ||
+|| stopAll() || stop all tasks ||
+-->
 appmanagement
 ------------------------------------------------------
 documentpreview
