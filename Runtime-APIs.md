@@ -108,7 +108,28 @@ location
 -->
 locale
 ------------------------------------------------------
+<table class="table table-bordered table-striped table-condensed">
+<tbody>
+</tbody>
+</table>
+<!--
+|| *name* || *description* ||
+-->
 email
 ------------------------------------------------------
+<table class="table table-bordered table-striped table-condensed">
+<tbody>
+</tbody>
+</table>
+<!--
+|| *name* || *description* ||
+-->
 screen
 ------------------------------------------------------
+<table class="table table-bordered table-striped table-condensed">
+<tbody>
+</tbody>
+</table>
+<!--
+|| *name* || *description* ||
+-->
