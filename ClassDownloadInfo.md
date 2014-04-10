@@ -1,6 +1,6 @@
 Properties
 ------------------------------------------------------
-<table>
+<table class="table table-bordered table-striped table-condensed">
 <tbody>
 <tr><td><em>Name</em></td><td><em>Read/Write</em></td><td><em>Description</em></td></tr>
 <tr><td>id</td><td>R</td><td>the infoid</td></tr>
