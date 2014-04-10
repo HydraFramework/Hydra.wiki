@@ -108,13 +108,11 @@ location
 -->
 locale
 ------------------------------------------------------
-<table class="table table-bordered table-striped table-condensed">
-<tbody>
-</tbody>
-</table>
-<!--
-|| *name* || *description* ||
--->
+use locale directly, e.g. 
+```lua
+local locale = registry.getService("locale")
+print(locale["some.locale.key"])
+```
 email
 ------------------------------------------------------
 <table class="table table-bordered table-striped table-condensed">
