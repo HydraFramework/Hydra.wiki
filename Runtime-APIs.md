@@ -99,16 +99,17 @@ location
 <table class="table table-bordered table-striped table-condensed">
 <tbody>
 <tr><td><em>name</em></td><td><em>description</em></td></tr>
-<tr><td>addLocationWatcher(func:[[LuaFunction|ClassLuaFunction]] | watcher:[[LuaFunctionWatcher|ClassLuaFunctionWatcher]] | add location watcher, will be called when location changes. callback(location:[[LuaLocation|ClassLuaLocation]])</td></tr>
+<tr><td>addLocationWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]]</td><td>add location watcher, will be called when location changes. callback(location:[[LuaLocation|ClassLuaLocation]])</td></tr>
 <tr><td>addHeadingWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]]</td><td>add heading watcher, will be called when heading changes. callback(heading:[[LuaHeading|ClassLuaHeading]])</td></tr>
 <tr><td>start():boolean</td><td>start location service</td></tr>
 <tr><td>stop():boolean</td><td>stop location service</td></tr>
 <tr><td>newLocation(latitude:float,longitude:float):[[LuaLocation|ClassLuaLocation]]</td><td>create a new LuaLocation Object</td></tr>
 </tbody>
 </table>
+</table>
 <!--
 || *name* || *description* ||
-|| addLocationWatcher(func:[[LuaFunction|ClassLuaFunction]] | watcher:[[LuaFunctionWatcher|ClassLuaFunctionWatcher]] | add location watcher, will be called when location changes. callback(location:[[LuaLocation|ClassLuaLocation]]) ||
+|| addLocationWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]] || add location watcher, will be called when location changes. callback(location:[[LuaLocation|ClassLuaLocation]]) ||
 || addHeadingWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]] || add heading watcher, will be called when heading changes. callback(heading:[[LuaHeading|ClassLuaHeading]]) ||
 || start():boolean || start location service ||
 || stop():boolean || stop location service ||
