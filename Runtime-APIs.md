@@ -1,9 +1,20 @@
-# Constants
-* Global Events:
- * EventKeyShake               @"Shake"
- * EventKeyPushTokenUpdated    @"PushTokenUpdated"
- * EventHandleOpenURL          @"HandleOpenURL"
- * EventKeyPushNotification    @"PushNotification"
- * EventKeyOnBackground        @"OnBackground"
- * EventKeyOnForeground        @"OnForeground"
-
+Constants
+======================================================
+Global Events:
+------------------------------------------------------
+```lua
+DEVICE_SHAKE = "Shake"
+PUSH_TOKEN_UPDATED = "PushTokenUpdated"
+PUSH_NOTIFICATION = "PushNotification"
+HANDLE_OPEN_URL = "HandleOpenURL"
+FW_HTTP_403_3_1 = "FW_HTTP_403_3_1"
+FW_HTTP_403_2_2 = "FW_HTTP_403_2_2"
+```
+***
+Sample Code (Listen for Device Shake Event):
+```lua
+local Event = require "framework.event"
+Event.gbind(Event.DEVICE_SHAKE, function(e)
+    print(e)
+end)
+```
