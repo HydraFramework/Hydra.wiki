@@ -28,16 +28,21 @@ Services
 ======================================================
 download
 ------------------------------------------------------
-* add(url:string):[[ DownloadInfo | ClassDownloadInfo ]]
-* add(url:string, cachekey:string):[[ DownloadInfo | ClassDownloadInfo ]]
-* query(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]
-* delete(infoid:string):boolean
-* pause(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]
-* resume(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]
-* stop(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]
-* pauseAll
-* resumeAll
-* stopAll
+<table class="table table-bordered table-striped table-condensed">
+<tbody>
+<tr><td>name</td><td>description</td></tr>
+<tr><td>add(url:string):[[ DownloadInfo | ClassDownloadInfo ]]</td><td>add a url to the download service, and return the download info object.</td></tr>
+<tr><td>add(url:string, cachekey:string):[[ DownloadInfo | ClassDownloadInfo ]]</td><td>add a url to the download service, and return the download info object.</td></tr>
+<tr><td>query(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]</td><td>query the download info object by info id</td></tr>
+<tr><td>delete(infoid:string):boolean</td><td>cancel download task by info id, and remove everything.</td></tr>
+<tr><td>pause(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]</td><td>pause task by info id and return download info</td></tr>
+<tr><td>resume(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]</td><td>resume task by info id and return download info</td></tr>
+<tr><td>stop(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]</td><td>stop task by info id and return download info</td></tr>
+<tr><td>pauseAll()</td><td>pause all tasks</td></tr>
+<tr><td>resumeAll()</td><td>resume all tasks</td></tr>
+<tr><td>stopAll()</td><td>stop all tasks</td></tr>
+</tbody>
+</table>
 
 appmanagement
 ------------------------------------------------------
