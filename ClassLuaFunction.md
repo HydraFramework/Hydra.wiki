@@ -1,4 +1,5 @@
-In Native:
+In Native
+------------------------------------------------------
 <table class="table table-bordered table-striped table-condensed">
 <tbody>
 <tr><td><em>name</em></td><td><em>description</em></td></tr>
@@ -14,5 +15,6 @@ In Native:
 || executeWithoutReturnValue(...):void || execute lua function inside coroutine ||
 -->
 
-In Lua:
+In Lua
+------------------------------------------------------
 Simple Lua Closure/Function
