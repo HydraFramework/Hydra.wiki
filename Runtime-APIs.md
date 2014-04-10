@@ -30,7 +30,7 @@ download
 ------------------------------------------------------
 <table class="table table-bordered table-striped table-condensed">
 <tbody>
-<tr><td>name</td><td>description</td></tr>
+<tr><td><em>name</em></td><td><em>description</em></td></tr>
 <tr><td>add(url:string):[[ DownloadInfo | ClassDownloadInfo ]]</td><td>add a url to the download service, and return the download info object.</td></tr>
 <tr><td>add(url:string, cachekey:string):[[ DownloadInfo | ClassDownloadInfo ]]</td><td>add a url to the download service, and return the download info object.</td></tr>
 <tr><td>query(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]]</td><td>query the download info object by info id</td></tr>
@@ -44,7 +44,7 @@ download
 </tbody>
 </table>
 <!--
-|| name || description ||
+|| *name* || *description* ||
 || add(url:string):[[ DownloadInfo | ClassDownloadInfo ]] || add a url to the download service, and return the download info object.||
 || add(url:string, cachekey:string):[[ DownloadInfo | ClassDownloadInfo ]] || add a url to the download service, and return the download info object.||
 || query(infoid:string):[[ DownloadInfo | ClassDownloadInfo ]] || query the download info object by info id||
@@ -60,7 +60,7 @@ appmanagement
 ------------------------------------------------------
 <table class="table table-bordered table-striped table-condensed">
 <tbody>
-<tr><td>name</td><td>description</td></tr>
+<tr><td><em>name</em></td><td><em>description</em></td></tr>
 <tr><td>installFile(filePath:string, appId:string):boolean</td><td>install app from local path (path from downloadinfo)</td></tr>
 <tr><td>installURL(url:string, appId:string):boolean</td><td>install app from remote url</td></tr>
 <tr><td>scan()</td><td>refresh installed apps</td></tr>
@@ -72,7 +72,7 @@ appmanagement
 </tbody>
 </table>
 <!--
-|| name || description ||
+|| *name* || *description* ||
 || installFile(filePath:string, appId:string):boolean || install app from local path (path from downloadinfo) ||
 || installURL(url:string, appId:string):boolean || install app from remote url ||
 || scan() || refresh installed apps ||
