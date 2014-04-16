@@ -140,3 +140,6 @@ screen
 <!--
 || *name* || *description* ||
 -->
+Open APIs
+======================================================
+[sqlite3](http://lua.sqlite.org/index.cgi/doc/tip/doc/lsqlite3.wiki)
