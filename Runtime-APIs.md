@@ -131,6 +131,23 @@ email
 <!--
 || *name* || *description* ||
 -->
+```lua
+	local emailservice = registry.getService("email")
+	emailservice:send{
+		subject = "Subject",
+		recipients = {"test@hp.com"},
+		ccrecipients = {"test@hp.com"},
+		bccrecipients = {"test@hp.com"},
+		body = "Message Body",
+		attachments = {
+			{
+				name = "snapshot.png",
+				mime = "image/png",
+				data = _root.snapshot:getPNGData()
+			}
+		}
+	}
+```
 screen
 ------------------------------------------------------
 <table class="table table-bordered table-striped table-condensed">
