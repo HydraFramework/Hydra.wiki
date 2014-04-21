@@ -44,6 +44,7 @@ download
 </tbody>
 </table>
 <!--
+python /Library/Python/2.7/site-packages/markdown2.py -x wiki-tables FOO.txt
 || *name* || *description* ||
 || add(url:string):[[ DownloadInfo | ClassDownloadInfo ]] || add a url to the download service, and return the download info object.||
 || add(url:string, cachekey:string):[[ DownloadInfo | ClassDownloadInfo ]] || add a url to the download service, and return the download info object.||
@@ -156,6 +157,22 @@ screen
 </table>
 <!--
 || *name* || *description* ||
+-->
+contacts
+------------------------------------------------------
+<table class="table table-bordered table-striped table-condensed">
+<tbody>
+<tr><td><em>name</em></td><td><em>description</em></td></tr>
+<tr><td>load(func:[[LuaFunction|ClassLuaFunction]]):void | load contacts, func will be invoked on complete</td></tr>
+<tr><td>addChangeWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]]</td><td>func will be invoked on contacts changes.</td></tr>
+<tr><td>getAll():List</td><td>get all contacts List, item in list: [[LuaRecord|ClassLuaRecord]]</td></tr>
+</tbody>
+</table>
+<!--
+|| *name* || *description* ||
+| load(func:[[LuaFunction|ClassLuaFunction]]):void | load contacts, func will be invoked on complete |
+| addChangeWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]] | func will be invoked on contacts changes. |
+| getAll():List | get all contacts List, item in list: [[LuaRecord|ClassLuaRecord]] |
 -->
 Open APIs
 ======================================================
