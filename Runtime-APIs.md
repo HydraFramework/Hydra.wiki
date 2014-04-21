@@ -182,6 +182,9 @@ contacts
 	contactsService:load(function(cs, success)
 		print(cs, success)
 		for i,v in ipairs(cs.all) do
+			for i2,v2 in pairs(v) do
+				print(i2,v2)
+			end
 			print(i,v.fullName, json.encode(v.phones))
 		end
 	end)
