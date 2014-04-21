@@ -174,6 +174,18 @@ contacts
 || addChangeWatcher(func:[[LuaFunction|ClassLuaFunction]]):[[LuaFunctionWatcher|ClassLuaFunctionWatcher]] || func will be invoked on contacts changes. ||
 || getAll():List || get all contacts List, item in list: [[LuaRecord|ClassLuaRecord]] ||
 -->
+```lua
+	local contactsService = registry.getService("contacts")
+	local watcher = contactsService:addChangeWatcher(function(...)
+		print(...)
+	end)
+	contactsService:load(function(cs, success)
+		print(cs, success)
+		for i,v in ipairs(cs.all) do
+			print(i,v.fullName, json.encode(v.phones))
+		end
+	end)
+```
 Open APIs
 ======================================================
 [sqlite3](http://lua.sqlite.org/index.cgi/doc/tip/doc/lsqlite3.wiki)
