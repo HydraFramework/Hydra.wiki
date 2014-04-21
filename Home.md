@@ -3,6 +3,7 @@
 * [Get Started](#get-started)
 * [Download](#download)
 * Documentation
+ * [[VM | VM]]
  * [[Runtime APIs | Runtime APIs]]
  * [[Hydra Framework APIs | Hydra Framework APIs]]
 * Milestones
