@@ -191,5 +191,6 @@ contacts
 ```
 Open APIs
 ======================================================
-[sqlite3](http://lua.sqlite.org/index.cgi/doc/tip/doc/lsqlite3.wiki)
-[sqlcipher](http://sqlcipher.net/sqlcipher-api/)
+[sqlite3](http://lua.sqlite.org/index.cgi/doc/tip/doc/lsqlite3.wiki) <br/>
+[sqlcipher](http://sqlcipher.net/sqlcipher-api/) <br/>
+[lua sqlite3](http://lua.sqlite.org/index.cgi/doc/tip/doc/lsqlite3.wiki) <br/>
