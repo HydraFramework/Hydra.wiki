@@ -194,3 +194,20 @@ Open APIs
 [sqlite3](http://lua.sqlite.org/index.cgi/doc/tip/doc/lsqlite3.wiki) <br/>
 [sqlcipher](http://sqlcipher.net/sqlcipher-api/) <br/>
 [lua sqlite3](http://lua.sqlite.org/index.cgi/doc/tip/doc/lsqlite3.wiki) <br/>
+
+Push
+======================================================
+```lua
+local utils = require "framework.utils"
+local Event = require "framework.event"
+
+Event.gbind(Event.PUSH_TOKEN_UPDATED, function(e)
+    print(e.token) -- nil on fail
+end)
+
+Event.gbind(Event.PUSH_NOTIFICATION, function(e)
+    print(e.alert, e.badge, e.body)
+end)
+
+utils.requestPushToken()
+```
