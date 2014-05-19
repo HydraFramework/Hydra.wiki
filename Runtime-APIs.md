@@ -198,6 +198,10 @@ image
 <tr><td>load(filePath):[[LuaImage|ClassLuaImage]]</td><td>load image from file.</td></tr>
 </tbody>
 </table>
+<!--
+|| *name* || *description* ||
+|| load(filePath):[[LuaImage|ClassLuaImage]] || load image from file. ||
+-->
 ```lua
 	local imageservice = registry.getService("image")
 	local img = imageservice:load(filePath)
