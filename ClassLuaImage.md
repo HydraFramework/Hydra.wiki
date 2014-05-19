@@ -8,7 +8,7 @@ Method
 <tr><td>getJPEGData(compress:float):bytearray</td><td>get jpeg encoded data.</td></tr>
 <tr><td>getSize():PackedArray</td><td>get image’s size, return 2 value: width, height.</td></tr>
 <tr><td>scale(width:int, height:int):[[LuaImage|ClassLuaImage]]</td><td>scale image with width,height</td></tr>
-<tr><td>mask(ing:[[LuaImage|ClassLuaImage]]):[[LuaImage|ClassLuaImage]]</td><td>mask image with some mask image.</td></tr>
+<tr><td>mask(img:[[LuaImage|ClassLuaImage]]):[[LuaImage|ClassLuaImage]]</td><td>mask image with some mask image.</td></tr>
 <tr><td>save(path:String, format:String):boolean</td><td>save image in disk, format can be png or jpeg.</td></tr>
 <tr><td>getThumbnail():[[LuaImage|ClassLuaImage]]</td><td>get thumbnail image. (Photo)</td></tr>
 <tr><td>getFullScreenImage():[[LuaImage|ClassLuaImage]]</td><td>get image with screen size. (Photo)</td></tr>
