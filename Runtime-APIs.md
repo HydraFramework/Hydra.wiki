@@ -189,7 +189,6 @@ contacts
 		end
 	end)
 ```
-
 image
 ------------------------------------------------------
 <table class="table table-bordered table-striped table-condensed">
@@ -210,6 +209,29 @@ image
 	local scaleh = height / 100
 	local scale = math.min(scalew, scaleh)
 	local scaled = img:scale(width/scale, height/scale)
+```
+photo
+------------------------------------------------------
+<table class="table table-bordered table-striped table-condensed">
+<tbody>
+<tr><td><em>name</em></td><td><em>description</em></td></tr>
+<tr><td>load(func:[[LuaFunction|ClassLuaFunction]]):void</td><td>load photos, func will be invoked on complete</td></tr>
+</tbody>
+</table>
+<!--
+|| *name* || *description* ||
+|| load(func:[[LuaFunction|ClassLuaFunction]]):void || load photos, func will be invoked on complete ||
+-->
+```lua
+	local photoservice = registry.getService("photo")
+	photoservice:load(function(groups)
+		for k,group in pairs(groups) do
+			print(group.name, group.type)
+			for i,v in ipairs(group.photos) do
+				print(i,v) -- v is kind of LuaImage
+			end
+		end
+	end)
 ```
 Open APIs
 ======================================================
