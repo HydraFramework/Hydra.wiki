@@ -189,6 +189,24 @@ contacts
 		end
 	end)
 ```
+
+image
+------------------------------------------------------
+<table class="table table-bordered table-striped table-condensed">
+<tbody>
+<tr><td><em>name</em></td><td><em>description</em></td></tr>
+<tr><td>load(filePath):[[LuaImage|ClassLuaImage]]</td><td>load image from file.</td></tr>
+</tbody>
+</table>
+```lua
+	local imageservice = registry.getService("image")
+	local img = imageservice:load(filePath)
+	local width,height = img:getSize()
+	local scalew = width / 100
+	local scaleh = height / 100
+	local scale = math.min(scalew, scaleh)
+	local scaled = img:scale(width/scale, height/scale)
+```
 Open APIs
 ======================================================
 [sqlite3](http://lua.sqlite.org/index.cgi/doc/tip/doc/lsqlite3.wiki) <br/>
