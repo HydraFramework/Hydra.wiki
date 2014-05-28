@@ -1,7 +1,7 @@
 --Draft--
 # VM划分
-旧版本每个APP都有一个独立的VM，每个Page也有一个独立的VM，新版本同一个APP的VM合并，共享使用同一个VM，不同Page的运行环境做隔离处理，并且共享APP的公共资源
-initialize.lua 的调用环境是APP级别
+旧版本每个APP都有一个独立的VM，每个Page也有一个独立的VM，新版本同一个APP的VM合并，共享使用同一个VM，不同Page的运行环境做隔离处理，并且共享APP的公共资源<br/>
+initialize.lua 的调用环境是APP级别<br/>
 pagexxx.lua 调用环境是Page级别, 每个page的环境独立
 
 ## Page全局成员变量查找规则是：
@@ -21,8 +21,8 @@ _S.something = "xxx"
 print(_S.something)
 ```
 # 一些优化建议
-1) 同一个sqlite db文件在整个生命周期里不应该被打开关闭多次
-基于现在同一个app的所有page的vm合并，现在可以在第一次打开db后保留引用在app环境上
+1) 同一个sqlite db文件在整个生命周期里不应该被打开关闭多次<br/>
+基于现在同一个app的所有page的vm合并，现在可以在第一次打开db后保留引用在app环境上<br/>
 例如：
 ```lua
 -- 所有userid公用同一个db的情况
