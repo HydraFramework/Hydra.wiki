@@ -26,6 +26,24 @@ end)
 
 Services
 ======================================================
+localnotification
+------------------------------------------------------
+```lua
+	local localnotificationservice = registry.getService("localnotification")
+	localnotificationservice:add{
+		sound = localnotificationservice.defaultSound,
+		title = "You have a new message.",
+		action = "ClickMe",
+		datetime = os.time() + 10, -- 10s later
+		body = {id = "0001"} -- any table map.
+	}
+
+	local Event = require "framework.event"
+	local json = require "json"
+	Event.gbind(Event.PUSH_NOTIFICATION, function(e)
+		print(json.encode(e.body))
+	end)
+```
 download
 ------------------------------------------------------
 <table class="table table-bordered table-striped table-condensed">
