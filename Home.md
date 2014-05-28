@@ -4,6 +4,7 @@
 * [Download](#download)
 * Documentation
  * [[VM | VM]]
+ * [[Lua APIs | LuaAPIs]]
  * [[Runtime APIs | Runtime APIs]]
  * [[Hydra Framework APIs | Hydra Framework APIs]]
 * Milestones
