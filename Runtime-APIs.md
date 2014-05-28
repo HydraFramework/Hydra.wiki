@@ -30,6 +30,7 @@ localnotification
 ------------------------------------------------------
 ```lua
 	local localnotificationservice = registry.getService("localnotification")
+	localnotificationservice:clear() -- remove all if required.
 	localnotificationservice:add{
 		sound = localnotificationservice.defaultSound,
 		title = "You have a new message.",
