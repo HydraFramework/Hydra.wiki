@@ -7,6 +7,7 @@
  * [[Lua APIs | LuaAPIs]]
  * [[Runtime APIs | Runtime APIs]]
  * [[Hydra Framework APIs | Hydra Framework APIs]]
+ * [[Best Practices | Best Practices]]
 * Milestones
  * [[Hydra 1.0 | Hydra 1.0]]
 
