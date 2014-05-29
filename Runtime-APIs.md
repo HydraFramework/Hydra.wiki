@@ -33,12 +33,16 @@ local deviceservice = registry.getService("device")
 for k,v in pairs(deviceservice) do
 	print(k,v)
 end
+
 while true do
 	print(deviceservice.batteryLevel) -- [16:18:27.236] 0.89999997615814
 	print(deviceservice.wlan)  -- [16:18:27.242] true
 	print(deviceservice.userAgent) -- [16:18:27.243] Mozilla/5.0 (iPhone; CPU iPhone OS 7_1 like Mac OS X) AppleWebKit/537.51.2 (KHTML, like Gecko) Mobile/11D167 MaryKayMobility/1.2.0
 	deviceservice.flashlight = not deviceservice.flashlight
-	sleep(10)
+	deviceservice:vibrate()
+	sleep(5)
+	deviceservice:playSoundFile("tap.aif")
+	sleep(5)
 end
 
 --[[
