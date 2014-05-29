@@ -26,6 +26,46 @@ end)
 
 Services
 ======================================================
+device
+------------------------------------------------------
+```lua
+local deviceservice = registry.getService("device")
+for k,v in pairs(deviceservice) do
+	print(k,v)
+end
+while true do
+	print(deviceservice.batteryLevel) -- [16:18:27.236] 0.89999997615814
+	print(deviceservice.wlan)  -- [16:18:27.242] true
+	print(deviceservice.userAgent) -- [16:18:27.243] Mozilla/5.0 (iPhone; CPU iPhone OS 7_1 like Mac OS X) AppleWebKit/537.51.2 (KHTML, like Gecko) Mobile/11D167 MaryKayMobility/1.2.0
+	deviceservice.flashlight = not deviceservice.flashlight
+	sleep(10)
+end
+
+--[[
+[16:18:27.223] os.version	7.1
+[16:18:27.224] modelId	iPhone4,1
+[16:18:27.224] framework.version	1.2.0
+[16:18:27.224] locale	zh_CN
+[16:18:27.224] macaddress	02:00:00:00:00:00
+[16:18:27.224] manufacturer	Apple
+[16:18:27.224] language	zh-Hans
+[16:18:27.225] identifier	A27997B2-9B8D-46C8-BEDD-825017A58A72
+[16:18:27.225] __id__	userdata: 0x165f9854
+[16:18:27.225] os.name	IOS
+[16:18:27.225] retina	true
+[16:18:27.225] uuid	A27997B2-9B8D-46C8-BEDD-825017A58A72
+[16:18:27.225] type	Mobile
+[16:18:27.225] model	iPhone 4S
+[16:18:27.225] resolutionHeight	460
+[16:18:27.226] resolutionWidth	320
+[16:18:27.226] networkType	WCDMA
+[16:18:27.226] framework.name	com.marykay.china.mobilityApp
+
+[16:18:27.236] 0.89999997615814
+[16:18:27.242] true
+[16:18:27.243] Mozilla/5.0 (iPhone; CPU iPhone OS 7_1 like Mac OS X) AppleWebKit/537.51.2 (KHTML, like Gecko) Mobile/11D167 MaryKayMobility/1.2.0
+]]
+```
 localnotification
 ------------------------------------------------------
 ```lua
