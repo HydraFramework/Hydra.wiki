@@ -46,3 +46,19 @@ if ret.responseCode ~= 200 or ret.error then
     -- 需要判断最终ret.error是不是没有错误，没有错误才能认为somedownloadpath的文件是完整的。
 end
 ```
+## box2d
+```lua
+	local box2d = require "box2d"
+	local vec2 = box2d.new_vec2(100, 100)
+	local world = box2d.new_world(vec2)
+	
+	local body1 = world:create_body{
+		["type"] = "dynamic",
+		position = box2d.new_vec2(10, 10)
+	}
+	local fixture1 = body1:create_fixture{
+		shape = box2d.new_shape_circle(10),
+		density = 1,
+		restitution = 0.5
+	}
+```
