@@ -315,7 +315,9 @@ end)
 
 Event.gbind(Event.PUSH_NOTIFICATION, function(e)
     print(e.alert, e.badge, e.body)
-    print(base.getGSandbox():get("notification_data"))
+
+    print(base.getGSandbox():get("notification_data")) -- any place you want after app launch.
+    base.getGSandbox():put("notification_data", nil) -- clear data
 end)
 
 utils.requestPushToken()
