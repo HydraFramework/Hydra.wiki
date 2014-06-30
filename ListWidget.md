@@ -1,3 +1,15 @@
+onselected:LuaFunction<br/>
+__section_header_height: Number or LuaFunction<br/>
+__section_header_data: Map or LuaFunction<br/>
+__section_footer_height: Number or LuaFunction<br/>
+__section_footer_data: Map or LuaFunction<br/>
+__row_height: Number or LuaFunction<br/>
+__row_data: Map or LuaFunction<br/>
+__row_count: Number or LuaFunction<br/>
+__index_titles: Array or LuaFunction<br/>
+__title_index: Number or LuaFunction<br/>
+__section_count: Number or LuaFunction<br/>
+
 ```lua
 -- section range 0-MAX, row range 0-MAX
 
