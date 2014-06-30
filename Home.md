@@ -6,6 +6,7 @@
  * [[VM | VM]]
  * [[Lua APIs | LuaAPIs]]
  * [[Runtime APIs | Runtime APIs]]
+ * [[Widgets | Widgets]]
  * [[Hydra Framework APIs | Hydra Framework APIs]]
  * [[Best Practices | Best Practices]]
 * Milestones
