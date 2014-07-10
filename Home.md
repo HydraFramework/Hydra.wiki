@@ -20,4 +20,10 @@
 * Platform Independent
 
 <h3 id='get-started'>Get Started</h3>
+```
+git clone https://github.com/HydraFramework/release-ios.git
+cd HydraDemo
+pod install
+open HydraDemo.xcworkspace
+```
 <h3 id='download'>Download</h3>
