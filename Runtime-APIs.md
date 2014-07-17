@@ -25,7 +25,9 @@ local Event = require "framework.event"
 Event.gbind(Event.DEVICE_SHAKE, function(e)
     print(e)
 end)
-
+```
+Sample Code (Monitor background/foreground):
+```lua
 Event.gbind("OnBackground", function()
     print("OnBackgroundOnBackground")
 end)
