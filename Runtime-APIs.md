@@ -28,6 +28,7 @@ end)
 ```
 Sample Code (Monitor background/foreground):
 ```lua
+local Event = require "framework.event"
 Event.gbind("OnBackground", function()
     print("OnBackgroundOnBackground")
 end)
