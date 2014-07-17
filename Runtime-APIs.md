@@ -9,6 +9,9 @@ PUSH_TOKEN_UPDATED = "PushTokenUpdated"
 PUSH_NOTIFICATION = "PushNotification"
 HANDLE_OPEN_URL = "HandleOpenURL"
 
+OnBackground = "OnBackground"
+OnForeground = "OnForeground"
+
 NETWORK_TYPE_CHANGED = "NetworkTypeChanged"
 
 --FW Events
@@ -21,6 +24,13 @@ Sample Code (Listen for Device Shake Event):
 local Event = require "framework.event"
 Event.gbind(Event.DEVICE_SHAKE, function(e)
     print(e)
+end)
+
+Event.gbind("OnBackground", function()
+    print("OnBackgroundOnBackground")
+end)
+Event.gbind("OnForeground", function()
+    print("OnForegroundOnForeground")
 end)
 ```
 
