@@ -13,25 +13,10 @@ __section_count: Number or LuaFunction<br/>
 ```lua
 -- section range 0-MAX, row range 0-MAX
 
-local items = {}
-
-for i=1,10 do
-    local item
-    item = {
-        title = {text = "xxx"},
-        btn = {
-            onclick = function()
-                item.title.text = "yyy"
-                list:reload(0, i - 1) -- reload row by section&row
-            end}
-    }
-    table.insert(items, item)
-end
-
-list.__row_count = #(items)
+list.__row_count = 100
 -- or
 list.__row_count = function(list, section)
-    return #(items) -- row count by section in list
+    return section * 3 -- row count by section in list
 end
 
 list.__row_height = 60
@@ -40,9 +25,22 @@ list.__row_height = function(list, section, row)
     return 60 -- row height by section&row in list
 end
 
+local selectedMap = {}
 list.__row_data = function(list, section, row)
-    return items[row + 1]
+    local item = {
+        title = {text = selectedMap[section .. "_" .. row] and "selected" or "not selected"},
+        btn = {
+            onclick = function()
+                if selectedMap[section .. "_" .. row] then
+                    selectedMap[section .. "_" .. row] = false
+                else
+                    selectedMap[section .. "_" .. row] = true
+                end
+                list:reload(section, row) -- reload row by section&row
+            end}
+    }
+    return item
 end
-list.__section_count = 1
+list.__section_count = 3
 list:reload()
 ```
