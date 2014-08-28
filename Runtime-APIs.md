@@ -52,7 +52,7 @@ while true do
 	print(deviceservice.wlan)  -- [16:18:27.242] true
 	print(deviceservice.userAgent) -- [16:18:27.243] Mozilla/5.0 (iPhone; CPU iPhone OS 7_1 like Mac OS X) AppleWebKit/537.51.2 (KHTML, like Gecko) Mobile/11D167 MaryKayMobility/1.2.0
 	deviceservice.flashlight = not deviceservice.flashlight
-	device.statusBarHidden = not device.statusBarHidden
+	deviceservice.statusBarHidden = not device.statusBarHidden
 	deviceservice:vibrate()
 	sleep(5)
 	deviceservice:playSoundFile("tap.aif")
