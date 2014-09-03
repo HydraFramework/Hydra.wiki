@@ -2,8 +2,8 @@
 local orm = require "framework.orm"
 ```
 ### New Context
-local context = orm.new(<db>, {
-  ["tablename"] = <table definition map>,
+local context = orm.new(&lt;db&gt;, {
+  ["tablename"] = &lt;table definition map&gt;,
   ...
 })
 ```lua
@@ -34,7 +34,7 @@ local context = orm.new(db, {
 })
 ```
 ### insert row
-local row = context.<tablename>("new|insert", {modelmap})
+local row = context.&lt;tablename&gt;("new|insert", {modelmap})
 ```lua
 local row = context.blob("new", {
     path = "test",
@@ -48,7 +48,7 @@ row.typeid = "2"
 row:update()
 ```
 ### get all or by condition
-local results = context.<tablename>("list|select", format, ...)
+local results = context.&lt;tablename&gt;("list|select", format, ...)
 ```lua
 local results = context.blob("list", "id>? and typeid=?", 40, 2)
 for k,v in ipairs(results) do
@@ -56,9 +56,9 @@ for k,v in ipairs(results) do
 end
 ```
 ### delete
-context.<tablename>("delete", format, ...)
+context.&lt;tablename&gt;("delete|remove", format, ...)
 or
-row:delete()
+row:delete() or row:remove()
 ```lua
 context.blob("delete", "id=? and typeid=?", 40, 2)
 ```
