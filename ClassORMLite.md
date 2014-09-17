@@ -62,3 +62,10 @@ row:delete() or row:remove()
 ```lua
 context.blob("delete", "id=? and typeid=?", 40, 2)
 ```
+
+### SQL
+context.&lt;select|update|delete|insert&gt;(sql, ...)
+```lua
+local results = context.select("select * from aa,bb where aa.id=bb.id and aa.cc=?", 22)
+context.update("update aa where cc=?", 22)
+```
