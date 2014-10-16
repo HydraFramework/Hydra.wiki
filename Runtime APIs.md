@@ -25,6 +25,10 @@ local Event = require "framework.event"
 Event.gbind(Event.DEVICE_SHAKE, function(e)
     print(e)
 end)
+-- Lua 5.2
+Event.gbind(Event.DEVICE_SHAKE, function(e)
+    print(e)
+end, _ENV)
 ```
 Sample Code (Monitor background/foreground):
 ```lua
@@ -35,6 +39,14 @@ end)
 Event.gbind("OnForeground", function()
     print("OnForegroundOnForeground")
 end)
+-- Lua 5.2
+Event.gbind("OnBackground", function()
+    print("OnBackgroundOnBackground")
+end, _ENV)
+Event.gbind("OnForeground", function()
+    print("OnForegroundOnForeground")
+end, _ENV)
+
 ```
 
 Services
