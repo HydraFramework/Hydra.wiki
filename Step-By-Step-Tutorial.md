@@ -1,6 +1,8 @@
 ...
 
-### add Weixin Service
+### 添加微信服务
+因为历史遗留问题，不要使用非本页相关代码
+
 1. Podfile
 ```
 pod 'HydraWexinService/Debug', '~> 0.0.5'
