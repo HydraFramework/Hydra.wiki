@@ -1,6 +1,7 @@
 * [What's Hydra](#whats-hydra)
 * [Why Hydra](#why-hydra)
 * [Get Started](#get-started)
+* [[Step By Step Tutorial | Step By Step Tutorial]]
 * [Download](#download)
 * Documentation
  * [[VM | VM]]
